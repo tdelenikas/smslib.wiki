@@ -1,6 +1,7 @@
 # SMSLib v4 Documentation
 
-Please note that SMSLib v4 is under active development - functionality and/or documentation are not yet finalized!
+SMSLib v4 is a **work in progress** - functionality and/or documentation are not yet finalized.
+For questions and feedback, please visit the [SMSLib Discussion Group](https://groups.google.com/d/forum/smslib).
 
 ### General information
 
