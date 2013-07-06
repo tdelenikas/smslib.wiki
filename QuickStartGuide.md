@@ -82,7 +82,7 @@ The `terminate()` call ensures the proper shutdown of the SMSLib service. Howeve
 
 ## The Gateway class(es)
 
-A **Gateway** is SMSLib's term for defining a service that can send or receive sms messages. So, a gateway is almost always a bulk sms operator or a gsm modem.
+A **Gateway** is SMSLib's term for defining a service that can send or receive sms messages. So, a gateway is almost always a gsm modem or a bulk sms operator.
 
 You should define at least one gateway. Without any gateways, SMSLib is 'muted' and cannot do much... gateways are predefined SMSLib classes and each gateway corresponds to a bulk sms operators for who SMSLib has support. Check the [Gateway Feature Map](https://github.com/smslib/smslib/wiki/GatewayFeatureMap) for supported services and/or features.
 
@@ -113,6 +113,6 @@ OutboundMessage m = new OutboundMessage("301234999999", "Hello there!");
 Service.getInstance().send(m);
 ```
 
-We define a `OutboundMessage` class with the recipient's number (msisdn) and the actual message. Then, we pass it over to the Service, using the `send()` method. You will get back a TRUE if the message was sent successfully.
+We define a `OutboundMessage` object with the recipient's number (msisdn) and the actual message. Then, we pass it over to the Service, using the `send()` method. You will get back a TRUE if the message was sent successfully.
 
 The `send()` method is a synchronous method, i.e. you will block until the message is sent (or failed). You could also use `queue()` to instruct SMSLib to send the message in the background.

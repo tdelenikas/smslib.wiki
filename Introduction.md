@@ -2,7 +2,7 @@
 
 Welcome to the **SMSLib v4** release.
 
-## What is SMSLib
+## What is SMSLib?
 
 SMSLib is a SMS messaging library.
 
