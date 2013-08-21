@@ -20,7 +20,7 @@ So
 MsIsdn recipient = new MsIsdn("306974000000");
 ```
 
-is defined as a national number, but most of the times it works. For more fine grained control, or if you face issued with  your provider, you can use the detailed syntax like this:
+is defined as a national number, but most of the times it works as the network recognizes the international number prefix. For more fine grained control, or if you face issued with  your provider, you can use the detailed syntax like this:
 
 
 ```
@@ -35,7 +35,7 @@ MsIsdn recipient = new MsIsdn("6974000000", Type.National);
 
 ### How fast can SMSLib send messages?
 
-If you are using GSM modems, SMSLib can send with a rate of about 6 messages per minute. This is a GSM network limit. This rate is actually lower, as you are advised not to send messages continously without pausing and letting the modem take a breath. GPRS sending is not currently supported.
+If you are using GSM modems, SMSLib can send with a rate of about 6 messages per minute. This is a GSM network limit. This rate is actually lower, as you are advised not to send messages continuously without pausing and letting the modem take a breath. GPRS sending is not currently supported.
 
 If you are using one of the supported bulk operators, the dispatch speed is much higher.
 

@@ -21,7 +21,6 @@ SMSLib v4 has been redesigned almost from the ground up. Here are the general go
  * Implement a simple architecture which can be easily extended.
  * Event/callback driven programming model.
  * Consistent model for both GSM modems and bulk operators.
- * Hierarchical and modular project layout.
  * Simpler serial port handling.
  * Java and .NET (IKVM) targets.
  * Maven support.
