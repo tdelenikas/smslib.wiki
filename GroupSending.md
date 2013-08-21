@@ -43,7 +43,7 @@ You can add as many groups and/or recipients as your available memory permits.
 If you want to send a message to a predefined group, do
 
 ```
-Service.getInstance().queue(new OutboundMessage("family", "Greeting, family!");
+Service.getInstance().queue(new OutboundMessage("family", "Greetings, family!");
 ```
 
 Note that a message sent to a group automatically creates many similar messages (with different recipients). So prepare to receive many callback calls - as many as your group's recipients.
