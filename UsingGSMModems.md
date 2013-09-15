@@ -21,10 +21,10 @@ In order to use a serial modem, you must manually install the java communication
 
 <table border="1">
 <tr><td><b>Operating system</b></td><td><b>JavaComm library</b></td></tr>
-<tr><td>Win/32 systems</td><td><a href="http://smslib.org/download/">JavaComm v2</a> or <a href="http://rxtx.qbang.org/pub/rxtx/rxtx-2.1-7-bins-r2.zip">RxTx v2.1.7</a></td></tr>
-<tr><td>Win/64 systems</td><td><a href="http://mfizz.com/oss/rxtx-for-java">RxTx 64bit builds</a></td></tr>
-<tr><td>Win/64 systems</td><td>Alternatively, install the 32bit JDK and follow the Win/32 instructions above.</td></tr>
-<tr><td>Linux/Unix</td><td><a href="http://rxtx.qbang.org/">RxTx</a> (probably) has a build for you. Or check out the <a href="http://www.oracle.com/technetwork/java/index-jsp-141752.html">Java Comm v3</a> directly from Oracle.</td></tr>
+<tr><td>x86 systems</td><td><a href="http://smslib.org/download/">JavaComm v2</a> for Windows, or <a href="http://rxtx.qbang.org/pub/rxtx/rxtx-2.1-7-bins-r2.zip">RxTx v2.1.7</a>.</td></tr>
+<tr><td>x64 systems</td><td><a href="http://mfizz.com/oss/rxtx-for-java">RxTx 64bit builds.</a></td></tr>
+<tr><td>x64 systems</td><td>Alternatively, install the 32bit JDK and follow the x86 instructions above.</td></tr>
+<tr><td>Linux/Unix or other O/S</td><td><a href="http://rxtx.qbang.org/">RxTx</a> (probably) has a build for you. Or check out the <a href="http://www.oracle.com/technetwork/java/index-jsp-141752.html">Java Comm v3</a> directly from Oracle.</td></tr>
 </table>
 
 Follow the installation instructions of the comm package you choose **very carefully!** Most (if not all) modem connectivity problems are due to incorrent java comm installation.
