@@ -19,7 +19,7 @@ Comm2IP is a .NET/C# application which can be easily built with Visual Studio 20
 
 For SMSLib, clone the source repository and follow the typical Maven cycles.
 
-The `mvn package` cycle also builds the .NET Framework library. If you work on Linux, remember to edit the main `pom.xml` and remove the `smslib-dotnet` dependency!
+The `mvn package` cycle also builds the .NET Framework library. If you work on Linux, remember to edit the main `pom.xml` and remove the `xxx-dotnet` dependencies.
 
 ## Prebuilt binaries
 

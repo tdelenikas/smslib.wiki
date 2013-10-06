@@ -61,4 +61,4 @@ No.
 
 ### Does SMSLib support SMPP?
 
-No.
+Not yet.

@@ -13,7 +13,7 @@ SMSLib is also available as a all-inclusive .jar file, named `smslib-dep-VERSION
 To get the SMSLib binaries, you can:
 
 * Download and build source code yourselves (JDK 7, Maven v2.2 required).
-* Snapshot and release artifacts are frequently published in the SMSLib private Maven repository, located at [http://smslib.org/maven2/](http://smslib.org/maven2/).
+* Snapshot and release artifacts are frequently published at the [SMSLib private Maven repository](http://smslib.org/maven2/).
 
 If you are using Maven, add the following dependency to your project:
 
@@ -46,7 +46,7 @@ The .DLL library follows the name: `smslib-dotnet-VERSION.dll`.
 
 Make sure that you have included the necessary `smslib-dotnet-VERSION.dll` file in your project, as well as the `IKVM.OpenJDK.Core` library from the IKVM package.
 
-Snapshot .DLL binaries are also published on the [web site](http://smslib.org). Alternatively, you can build the DLL yourselves - the DLL is built via the normal `mvn package` cycle.
+Snapshot .DLL binaries are also published at the [SMSLib web site](http://smslib.org). Alternatively, you can build the DLL yourselves - the DLL is built via the normal `mvn package` cycle.
 
 ## The Service class
 

@@ -71,7 +71,7 @@ The required parameters are:
 * The baud rate.
 * SIM Pin
 * SIM Pin2
-* The Message Service Center number of your network. If not given, your modem will try to use it's default SC number - this may or may not work properly.
+* The Message Service Center number of your network / provider. If you don't provide one, your modem will try to use it's default SC number - this may or may not work properly.
 
 An IP Modem gateway is initialized like this:
 
