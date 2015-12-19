@@ -23,6 +23,8 @@ For questions and feedback please open a [ticket](https://github.com/smslib/smsl
 
 ### Using SMSServer
 
+* [SMSServer Introduction](https://github.com/smslib/smslib/wiki/SMSServer)
+
 ### Configuration
 * [General Configuration](https://github.com/smslib/smslib/wiki/GeneralConfiguration)
 * [Modem Configuration](https://github.com/smslib/smslib/wiki/ModemConfiguration)
